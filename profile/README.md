@@ -24,7 +24,6 @@ As an indie mod author, I'm using all the tools available to develop this projec
 This organization is now the home of the project's source code and the place if you want to report issues or share ideas. I will do my best to answer. Everything is open source, let's spin the wheel! If you want to make side content for the DoT ecosystem, always make sure to include the license and credit the mods you are taking content from. A link, a dependency, just so player can come back to us. 
 
 Feel free to reach me on Discord!
-TheGoldenWorld
 
 ## Mods
 
